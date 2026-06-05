@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login Kelas</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            min-height:100vh;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,.5),
+                rgba(0,0,0,.5)
+            ),
+
+            url("jiro 2.jpg");
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            font-family:Arial, sans-serif;
+        }
+
+        .login-card{
+
+            width:100%;
+            max-width:450px;
+
+            background:white;
+
+            border-radius:25px;
+
+            padding:40px;
+
+            box-shadow:
+            0 10px 30px rgba(0,0,0,.2);
+
+            animation:muncul 1s ease;
+        }
+
+        @keyframes muncul{
+
+            from{
+                opacity:0;
+                transform:translateY(30px);
+            }
+
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+
+        }
+
+        .login-card h1{
+
+            font-size:2.2rem;
+            font-weight:bold;
+
+            text-align:center;
+
+            margin-bottom:10px;
+
+            color:#1624a0;
+        }
+
+        .login-card p{
+
+            text-align:center;
+
+            color:#666;
+
+            margin-bottom:30px;
+        }
+
+        .form-control{
+
+            height:55px;
+
+            border-radius:12px;
+
+            margin-bottom:20px;
+        }
+
+        .btn-masuk{
+
+            width:100%;
+
+            height:55px;
+
+            border:none;
+
+            border-radius:12px;
+
+            background:#1624a0;
+
+            color:white;
+
+            font-size:18px;
+
+            font-weight:bold;
+
+            transition:.3s;
+        }
+
+        .btn-masuk:hover{
+
+            background:#0d1b7a;
+
+            transform:scale(1.02);
+        }
+
+        .logo-kelas{
+
+            width:90px;
+            height:90px;
+
+            background:#0d6efd;
+
+            color:white;
+
+            border-radius:50%;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            margin:auto;
+            margin-bottom:20px;
+
+            font-size:35px;
+            font-weight:bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-card">
+
+        <div class="logo-kelas">
+            WEBE
+        </div>
+
+        <h1>Kas Kelas</h1>
+
+        <p>
+            Silahkan masukkan nama kelas terlebih dahulu
+        </p>
+
+        <form action="index2.html">
+
+            <input
+                type="text"
+                class="form-control"
+                placeholder="Contoh: X RPL 1"
+                required>
+
+            <button class="btn-masuk">
+                Masuk Website
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
